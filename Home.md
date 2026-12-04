@@ -1,0 +1,1 @@
+Shisui is a statically-typed, purely functional language without any variables. Everything is in this language is a function, even constants and immediates. This language is designed primarily for compiler-level and run-time level auto-differentiation.
